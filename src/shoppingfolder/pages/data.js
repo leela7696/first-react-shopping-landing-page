@@ -1,0 +1,31 @@
+export const Gents = {
+    title:"Gents Fashion",
+    image1:"assets/men/img1.jpg",
+    image2:"assets/men/img2.jpg",
+    image3:"assets/men/img3.jpg",
+    image4:"assets/men/img4.jpg",
+    image5:"assets/men/img5.jpg",
+    image6:"assets/men/img6.jpg",
+    price1:"$20",
+    price2:"$30",
+    price3:"$40",
+    price4:"$50",
+    price5:"$60",
+    price6:"$70",
+}
+
+export const Ladies = {
+    title:"Ladies Fashion",
+    image1:"assets/women/img7.jpg",
+    image2:"assets/women/img8.jpg",
+    image3:"assets/women/img9.jpg",
+    image4:"assets/women/img10.jpg",
+    image5:"assets/women/img11.jpg",
+    image6:"assets/women/img12.jpg",
+    price1:"$20",
+    price2:"$30",
+    price3:"$40",
+    price4:"$50",
+    price5:"$60",
+    price6:"$70",
+}

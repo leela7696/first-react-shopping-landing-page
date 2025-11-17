@@ -1,38 +1,249 @@
-.App {
+/* -------------------- GLOBAL -------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* -------------------- NAVBAR -------------------- */
+.navbar {
+  background-color: #fff;
+  padding: 15px 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Brand Logo */
+.navbar-brand img {
+  border-radius: 10px;
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  transition: 0.3s ease;
+}
+
+.navbar-brand img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+  cursor: pointer;
+}
+
+/* Navbar Links */
+.nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  margin-right: 14px;
+  color: #334155 !important;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+  transform: translateY(-1px);
+}
+
+.nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  padding: 10px 0;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.dropdown-item {
+  font-size: 15px;
+  padding: 10px 20px;
+  color: #334155;
+  transition: 0.3s;
+}
+
+.dropdown-item:hover {
+  background-color: #f8fafc;
+  color: #0d6efd;
+}
+
+/* Search Bar */
+form .form-control {
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+}
+
+form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(0, 98, 255, 0.25);
+}
+
+form .btn {
+  border-radius: 8px;
+  padding: 6px 16px;
+  transition: 0.3s;
+}
+
+form .btn:hover {
+  transform: scale(1.1);
+}
+
+/* -------------------- BANNER -------------------- */
+.bannerbox img {
+  width: 100%;
+}
+
+/* Women Banner */
+.bannerbox2 {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+  margin: 20px auto 40px auto;
+  transition: transform 0.45s ease-in-out, box-shadow 0.45s ease-in-out;
+}
+
+
+
+/* -------------------- COLLECTIONS (MEN & WOMEN) -------------------- */
+.menimages {
+  width: 100%;
   text-align: center;
+  margin-bottom: 50px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.menimages h2 {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Grid */
+.menimages div {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
 }
 
-.App-link {
-  color: #61dafb;
+/* Images */
+.menimages img {
+  width: 280px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.35s ease-in-out, box-shadow 0.35s ease-in-out;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* Hover Animation */
+.menimages img:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* -------------------- RESPONSIVE -------------------- */
+@media (max-width: 768px) {
+  .bannerbox2 {
+    height: 320px;
+    border-radius: 12px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .menimages img {
+    width: 45%;
+    height: 310px;
   }
+}
+
+@media (max-width: 480px) {
+  .bannerbox2 {
+    height: 250px;
+  }
+
+  .menimages img {
+    width: 100%;
+    height: 290px;
+  }
+}
+
+
+/* ---------------- FOOTER ---------------- */
+.footer {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 50px 0 25px 0;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 35px;
+  padding: 0 20px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.footer-section p {
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.footer-section ul li:hover {
+  color: #0ea5e9;
+  transform: translateX(4px);
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.social-icons svg:hover {
+  color: #0ea5e9;
+  transform: scale(1.1);
+}
+
+/* Divider */
+.footer hr {
+  width: 90%;
+  margin: 30px auto 15px auto;
+  border: none;
+  border-bottom: 1px solid #334155;
+}
+
+/* Copy Text */
+.footer p {
+  text-align: center;
+  font-size: 14px;
+  color: #94a3b8;
 }
